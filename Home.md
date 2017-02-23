@@ -24,3 +24,5 @@
 4. Archivematica & Archivematica python scripts/tools
 5. Storage will be local storage at this point
 6. Looking at Rails application for https://github.com/RockefellerArchiveCenter/dm_log
+
+![](https://drive.google.com/file/d/0B74oOQcTdnHjVnBNNnNXc3VYcXc/view?usp=sharing)
